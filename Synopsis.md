@@ -25,7 +25,7 @@ Social Network
 > Up is required to use the service.
 
 
-## Core Features:
+### Core Features:
 
 -   Users can log their media items (**movies, tv, games, books and
     music)** and keep a fancy looking profile to publicly showcase what
