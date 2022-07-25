@@ -1,14 +1,14 @@
 # **Group A -** **Synopsis for 5^th^ Semester Project**
 
-*Website Name*
+## Website Name
 
 WYDRN
 
-*Category*
+## Category
 
 Social Network
 
-*Members:*
+## Members:
 
 1.  Atharva Shah (Scrum Master)
 
@@ -24,13 +24,14 @@ Social Network
 
 7.  Anay Deshpande
 
-*Summary:*
+## Summary:
 
 > **WYDRN** (*What You Doing Right Now?*) is a Social Networking website
 > where you can track your **movies, tv, games, books and music**. Sign
 > Up is required to use the service.
->
-> **Core Features: -**
+
+
+## Core Features:
 
 -   Users can log their media items (**movies, tv, games, books and
     music)** and keep a fancy looking profile to publicly showcase what
