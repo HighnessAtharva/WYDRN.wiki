@@ -1,4 +1,4 @@
-# **Group A -** **Synopsis for 5^th^ Semester Project**
+# **Group A -** **Synopsis for 5th Semester Project**
 
 ## Website Name
 
@@ -11,17 +11,11 @@ Social Network
 ## Members:
 
 1.  Atharva Shah (Scrum Master)
-
 2.  Om Khulbe
-
 3.  Rashmi Kamble
-
 4.  Nikhil Haswani
-
 5.  Lavesh Milani
-
 6.  Atharva Shiurkar
-
 7.  Anay Deshpande
 
 ## Summary:
