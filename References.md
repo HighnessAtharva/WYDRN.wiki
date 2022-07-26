@@ -3,3 +3,5 @@
 [FPDF docs](http://www.fpdf.org/en/doc/index.php)
 
 [PHP Emails](https://www.geeksforgeeks.org/how-to-send-an-email-using-phpmailer/)
+
+[PDF Generation and Table Styling](http://www.fpdf.org/en/script/script14.php)
