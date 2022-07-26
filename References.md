@@ -1,3 +1,5 @@
 [How to Make Responsive Website](https://www.browserstack.com/guide/how-to-create-responsive-website)
 
 [FPDF docs](http://www.fpdf.org/en/doc/index.php)
+
+[PHP Emails](https://www.geeksforgeeks.org/how-to-send-an-email-using-phpmailer/)
