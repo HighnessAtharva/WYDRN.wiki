@@ -1,5 +1,3 @@
-# **Group A -** **Synopsis for 5th Semester Project**
-
 ## Website Name
 
 WYDRN
