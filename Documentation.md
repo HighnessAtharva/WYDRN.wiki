@@ -3,9 +3,7 @@
 - Also mention whether data is being requested or submitted to the server for each of these pages. 
 - If data is being submitted to the server mention the table->column name. Write about the APIs used. 
 - Try to be as detailed as possible. Write from a developer PoV. 
-- Attach a screenshot of the page for each of the following before writing the documentation for it. 
-
-`.htaccess` - 
+- Attach a screenshot of the page for each of the following before writing the documentation for it.  
 
 `feed.php` -
 
@@ -24,8 +22,6 @@
 `login.php` -
 
 `logout.php` -
-
-`media.php` -
 
 `media_book.php` -
 
