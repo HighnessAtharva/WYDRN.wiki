@@ -9,3 +9,5 @@
 [404 Pages To Check Out](https://www.searchenginejournal.com/404-page-examples/211154/)
 
 [Deployment Guide](https://www.google.com/amp/s/auth0.com/blog/amp/the-ultimate-guide-to-deploying-php-applications/)
+
+[Troubleshooting: Google Books Low Quality Covers](https://stackoverflow.com/questions/65562340/high-quality-book-covers-using-google-books-api)
