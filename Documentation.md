@@ -55,6 +55,7 @@
 ![Screenshot (69)](https://user-images.githubusercontent.com/108669344/181469259-40d7ca0e-1ff4-4974-b122-8ae8efebeb1a.png)
 
 `signup.php` -
+![signup](https://user-images.githubusercontent.com/68660002/181499400-45d9d485-3920-4b05-a154-eb811eb14caf.JPG)
 
 `welcome.php` -
 ![Screenshot (75)](https://user-images.githubusercontent.com/108669344/181469448-6612af15-6f8c-42e4-844b-cffd73b0eb38.png)
@@ -63,7 +64,7 @@
 ![Screenshot (74)](https://user-images.githubusercontent.com/108669344/181469127-6c954a93-1aa4-48ee-afd0-a450fc1a9575.png)
 
 `followers.php` -
-
+![followers](https://user-images.githubusercontent.com/68660002/181499439-0fdbae52-1d5c-46ed-8993-1ff7c6d91f90.JPG)
 
 `following.php` -
 ![Screenshot (72)](https://user-images.githubusercontent.com/108669344/181469184-dc109834-7428-49c5-bca1-f15f8cafd74e.png)
@@ -83,17 +84,23 @@
 `media_videogame.php` -
 ![Screenshot (87)](https://user-images.githubusercontent.com/108669344/181476305-569232dc-e1db-4f9a-9f93-29df43f4464a.png)
 
-`Browse/Books` -
+`Browse/Books` - 
+![book](https://user-images.githubusercontent.com/68660002/181501405-a4497041-3d22-4c63-bb13-2ccef3654ef7.JPG)
 
 `Browse/Movies` -
+![movie](https://user-images.githubusercontent.com/68660002/181501414-78cece88-3968-4e4a-b842-e9efe5ac7f30.JPG)
 
 `Browse/TV` -
+![tv](https://user-images.githubusercontent.com/68660002/181501471-5beb6851-2bca-4c75-8c44-d98cbe4d372d.JPG)
 
 `Browse/Albums` -
+![album](https://user-images.githubusercontent.com/68660002/181501431-342cc569-82ff-4474-b753-bec1f1901e7f.JPG)
 
 `Browse/Videogames` -
+![game](https://user-images.githubusercontent.com/68660002/181501546-1879ecc3-2722-4dca-8d91-45063a58d205.JPG)
 
 `mutual_view.php` -
+![mutual-view](https://user-images.githubusercontent.com/68660002/181499486-4c042f8a-2dfd-43a5-a81c-7adcdf770dd4.JPG)
 
 `profile.php` -
 ![Screenshot (71)](https://user-images.githubusercontent.com/108669344/181469382-5c2dca2d-2eaa-4965-8a4b-06f0f70644d5.png)
@@ -102,15 +109,16 @@
 ![Screenshot (78)](https://user-images.githubusercontent.com/108669344/181476400-855bd89f-46a9-48fb-8fcd-cee7f4c56b4f.png)
 
 `submit_new.php` -
-
+![pass-forgor](https://user-images.githubusercontent.com/68660002/181499521-2a75702c-0052-453f-b3c6-e667ba9f3c85.JPG)
 
 `delete_user.php` -
-
+![delete-account](https://user-images.githubusercontent.com/68660002/181499545-7ebfe07d-2922-4237-bb5f-ab0a7382cb25.JPG)
 
 `diary.php` -
 ![Screenshot (80)](https://user-images.githubusercontent.com/108669344/181476451-817c06c2-7c94-4882-83f9-4a30fab3fc4e.png)
 
 `diary_date.php` -
+![diary-date](https://user-images.githubusercontent.com/68660002/181499583-cbdbea76-b1ce-4b84-8301-193d8e6bba02.JPG)
 
 `edit_profile.php` -
 ![Screenshot (81)](https://user-images.githubusercontent.com/108669344/181476493-f16d9710-da5f-4025-87ef-b0ec80803b47.png)
