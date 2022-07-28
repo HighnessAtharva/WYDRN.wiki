@@ -7,11 +7,14 @@
 
 `feed.php` -
 
+![Screenshot (74)](https://user-images.githubusercontent.com/108669344/181469127-6c954a93-1aa4-48ee-afd0-a450fc1a9575.png)
+
 `follow.php` -
 
 `followers.php` -
 
 `following.php` -
+![Screenshot (72)](https://user-images.githubusercontent.com/108669344/181469184-dc109834-7428-49c5-bca1-f15f8cafd74e.png)
 
 `footer.php` -
 
@@ -20,6 +23,7 @@
 `header.php` -
 
 `login.php` -
+![Screenshot (69)](https://user-images.githubusercontent.com/108669344/181469259-40d7ca0e-1ff4-4974-b122-8ae8efebeb1a.png)
 
 `logout.php` -
 
@@ -36,6 +40,8 @@
 `mutual_view.php` -
 
 `profile.php` -
+![Screenshot (71)](https://user-images.githubusercontent.com/108669344/181469382-5c2dca2d-2eaa-4965-8a4b-06f0f70644d5.png)
+
 
 `reset_pass.php` -
 
@@ -52,6 +58,7 @@
 `verify.php` -
 
 `welcome.php` -
+![Screenshot (75)](https://user-images.githubusercontent.com/108669344/181469448-6612af15-6f8c-42e4-844b-cffd73b0eb38.png)
 
 `WYDRN.php` -
 
