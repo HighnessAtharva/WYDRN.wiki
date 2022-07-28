@@ -68,18 +68,33 @@
 * This page helps the user to create/ register as a new account.
 * It uses the _POST method to submit the data.
 * The data is submitted to the users table in the database.
+* After creating the new account the user is redirected to the login.php page to log in into his account.
 
 `welcome.php` -
 ![Screenshot (75)](https://user-images.githubusercontent.com/108669344/181469448-6612af15-6f8c-42e4-844b-cffd73b0eb38.png)
 * This page is used to make an entry to the diary of the user. It allows the user to add the current music he is listening to, the current book he is reading, the current tv show/ movie he is watched, or the current video game he played.
 * It is mandatory to add at least 1 media in order to post it to the feed.
+* The page uses the _POST method to submit the data to the database.
+* The data is sent to the 'data' table
+    1. Music is sent to 'album' and 'artist' column in the table.
+    2. TV-Show is sent to 'tv' column and platform is sent to 'streaming' columns respectively. 
+    3. Movies are sent to 'movie' column and date of release is submitted to 'year' column.
+    4. Books information is saved in 'book' column and 'author' column.
+* The submit button redirects user to profile.php page and saves the information and posts it to the feed.
+
 
 
 `feed.php` -
 ![Screenshot (74)](https://user-images.githubusercontent.com/108669344/181469127-6c954a93-1aa4-48ee-afd0-a450fc1a9575.png)
+* It is the social feed page where the user will see all of his following user's activities.
+* The data is requested from the database and uses the _GET function.
+* The user can click the username of any of his following user and he will be redirected to that particular user's page.
 
 `followers.php` -
 ![followers](https://user-images.githubusercontent.com/68660002/181499439-0fdbae52-1d5c-46ed-8993-1ff7c6d91f90.JPG)
+* This page shows the followers of the selected user.
+* It uses the _POST function.
+* It retrieves the data from the users table in the database.
 
 `following.php` -
 ![Screenshot (72)](https://user-images.githubusercontent.com/108669344/181469184-dc109834-7428-49c5-bca1-f15f8cafd74e.png)
