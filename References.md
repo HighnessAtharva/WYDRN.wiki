@@ -13,3 +13,5 @@
 [Deployment Guide](https://www.google.com/amp/s/auth0.com/blog/amp/the-ultimate-guide-to-deploying-php-applications/)
 
 [Troubleshooting: Google Books Low Quality Covers](https://stackoverflow.com/questions/65562340/high-quality-book-covers-using-google-books-api)
+
+[GIT UNDO](https://stackoverflow.com/questions/1616957/how-do-you-roll-back-reset-a-git-repository-to-a-particular-commit)
