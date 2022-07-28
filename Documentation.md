@@ -1,3 +1,6 @@
+# Walkthrough 
+
+## Instructions
 - Note the features and the functionalities provided by each of these web-pages in detail. 
 - Mention the type of request that is made (GET/POST), the forms that are attached, the button links, navigation. 
 - Also mention whether data is being requested or submitted to the server for each of these pages. 
