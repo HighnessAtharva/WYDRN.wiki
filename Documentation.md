@@ -6,52 +6,54 @@
 - Attach a screenshot of the page for each of the following before writing the documentation for it.  
 
 
-`error.php` -
+### `error.php` -
 
 
-`follow.php` -
+### `follow.php` -
 
 
-`footer.php` -
+### `footer.php` -
 
 
-`functions.php` -
+### `functions.php` -
 
 
-`header.php` -
+### `header.php` -
 
 
-`logout.php` -
 
 
-`search_users_ajax.php` -
+### `logout.php` -
 
 
-`delete_user_confirm.php` -
+### `search_users_ajax.php` -
 
 
-`reset_pass.php` -
+### `delete_user_confirm.php` -
 
 
-`send_reset_link.php` -
+### `reset_pass.php` -
 
 
-`verify.php` -
+### `send_reset_link.php` -
 
 
-`WYDRN.php` -
+### `verify.php` -
 
 
-`admin.php` -
+### `WYDRN.php` -
 
 
-`clear.php` -
+### `admin.php` -
 
 
-`connection.php` -
+### `clear.php` -
 
 
-`login.php` -
+### `connection.php` -
+
+
+### `login.php` -
 ![Screenshot (69)](https://user-images.githubusercontent.com/108669344/181469259-40d7ca0e-1ff4-4974-b122-8ae8efebeb1a.png)
 * It is the Login page for the app and checks for the information provided by the user.
 * It uses the _POST method
@@ -63,14 +65,14 @@
 * The signup button redirects user to signup.php to create a new account.
 
 
-`signup.php` -
+### `signup.php` -
 ![signup](https://user-images.githubusercontent.com/68660002/181499400-45d9d485-3920-4b05-a154-eb811eb14caf.JPG)
 * This page helps the user to create/ register as a new account.
 * It uses the _POST method to submit the data.
 * The data is submitted to the users table in the database.
 * After creating the new account the user is redirected to the login.php page to log in into his account.
 
-`welcome.php` -
+### `welcome.php` -
 ![Screenshot (75)](https://user-images.githubusercontent.com/108669344/181469448-6612af15-6f8c-42e4-844b-cffd73b0eb38.png)
 * This page is used to make an entry to the diary of the user. It allows the user to add the current music he is listening to, the current book he is reading, the current tv show/ movie he is watched, or the current video game he played.
 * It is mandatory to add at least 1 media in order to post it to the feed.
@@ -84,77 +86,74 @@
 
 
 
-`feed.php` -
+### `feed.php` -
 ![Screenshot (74)](https://user-images.githubusercontent.com/108669344/181469127-6c954a93-1aa4-48ee-afd0-a450fc1a9575.png)
 * It is the social feed page where the user will see all of his following user's activities.
 * The data is requested from the database and uses the _GET function.
 * The user can click the username of any of his following user and he will be redirected to that particular user's page.
 
-`followers.php` -
+### `followers.php` -
 ![followers](https://user-images.githubusercontent.com/68660002/181499439-0fdbae52-1d5c-46ed-8993-1ff7c6d91f90.JPG)
 * This page shows the followers of the selected user.
 * It uses the _POST function.
 * It retrieves the data from the users table in the database.
 
-`following.php` -
+### `following.php` -
 ![Screenshot (72)](https://user-images.githubusercontent.com/108669344/181469184-dc109834-7428-49c5-bca1-f15f8cafd74e.png)
 
-`media_book.php` -
+### `media_book.php` -
 ![Screenshot (83)](https://user-images.githubusercontent.com/108669344/181475924-bed40573-93c2-4a40-bdcc-ab519d84a93e.png)
 
-`media_movie.php` -
+### `media_movie.php` -
 ![Screenshot (84)](https://user-images.githubusercontent.com/108669344/181475943-018f0466-dd41-42dc-91fb-8ac1cf9870c8.png)
 
-`media_music.php` -
+### `media_music.php` -
 ![Screenshot (85)](https://user-images.githubusercontent.com/108669344/181476202-82e6232e-7157-434c-9aeb-b55287ebf3b7.png)
 
-`media_tv.php` -
+### `media_tv.php` -
 ![Screenshot (86)](https://user-images.githubusercontent.com/108669344/181476234-948cd68c-aef3-4d83-a1f9-7dbcb18856ea.png)
 
-`media_videogame.php` -
+### `media_videogame.php` -
 ![Screenshot (87)](https://user-images.githubusercontent.com/108669344/181476305-569232dc-e1db-4f9a-9f93-29df43f4464a.png)
 
-`Browse/Books` - 
+### `Browse/Books` - 
 ![book](https://user-images.githubusercontent.com/68660002/181501405-a4497041-3d22-4c63-bb13-2ccef3654ef7.JPG)
 
-`Browse/Movies` -
+### `Browse/Movies` -
 ![movie](https://user-images.githubusercontent.com/68660002/181501414-78cece88-3968-4e4a-b842-e9efe5ac7f30.JPG)
 
-`Browse/TV` -
+### `Browse/TV` -
 ![tv](https://user-images.githubusercontent.com/68660002/181501471-5beb6851-2bca-4c75-8c44-d98cbe4d372d.JPG)
 
-`Browse/Albums` -
+### `Browse/Albums` -
 ![album](https://user-images.githubusercontent.com/68660002/181501431-342cc569-82ff-4474-b753-bec1f1901e7f.JPG)
 
-`Browse/Videogames` -
+### `Browse/Videogames` -
 ![game](https://user-images.githubusercontent.com/68660002/181501546-1879ecc3-2722-4dca-8d91-45063a58d205.JPG)
 
-`mutual_view.php` -
+### `mutual_view.php` -
 ![mutual-view](https://user-images.githubusercontent.com/68660002/181499486-4c042f8a-2dfd-43a5-a81c-7adcdf770dd4.JPG)
 
-`profile.php` -
+### `profile.php` -
 ![Screenshot (71)](https://user-images.githubusercontent.com/108669344/181469382-5c2dca2d-2eaa-4965-8a4b-06f0f70644d5.png)
 
-`search_users.php` -
+### `search_users.php` -
 ![Screenshot (78)](https://user-images.githubusercontent.com/108669344/181476400-855bd89f-46a9-48fb-8fcd-cee7f4c56b4f.png)
 
-`submit_new.php` -
+### `submit_new.php` -
 ![pass-forgor](https://user-images.githubusercontent.com/68660002/181499521-2a75702c-0052-453f-b3c6-e667ba9f3c85.JPG)
 
-`delete_user.php` -
+### `delete_user.php` -
 ![delete-account](https://user-images.githubusercontent.com/68660002/181499545-7ebfe07d-2922-4237-bb5f-ab0a7382cb25.JPG)
 
-`diary.php` -
+### `diary.php` -
 ![Screenshot (80)](https://user-images.githubusercontent.com/108669344/181476451-817c06c2-7c94-4882-83f9-4a30fab3fc4e.png)
 
-`diary_date.php` -
+### `diary_date.php` -
 ![diary-date](https://user-images.githubusercontent.com/68660002/181499583-cbdbea76-b1ce-4b84-8301-193d8e6bba02.JPG)
 
-`edit_profile.php` -
+### `edit_profile.php` -
 ![Screenshot (81)](https://user-images.githubusercontent.com/108669344/181476493-f16d9710-da5f-4025-87ef-b0ec80803b47.png)
 
-`import_export.php` -
+### `import_export.php` -
 ![Screenshot (90)](https://user-images.githubusercontent.com/108669344/181505067-c9f6e353-9e8f-4459-9c74-3c900d677ac5.png)
-
-
-
