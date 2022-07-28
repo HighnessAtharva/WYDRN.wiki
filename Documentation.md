@@ -53,12 +53,27 @@
 
 `login.php` -
 ![Screenshot (69)](https://user-images.githubusercontent.com/108669344/181469259-40d7ca0e-1ff4-4974-b122-8ae8efebeb1a.png)
+* It is the Login page for the app and checks for the information provided by the user.
+* It uses the _POST method
+* It sends data to the users table in the database and checks for user_name and password in the database.
+* The password encryption function used is B_CRYPT() and encodes it.
+* The login button checks for the information and if correct redirects the user to the profile.php page.
+* This page makes use of cookies for auto login for the user using the remember me option.
+* The forgot password link redirects the user to send_reset_link.php page.
+* The signup button redirects user to signup.php to create a new account.
+
 
 `signup.php` -
 ![signup](https://user-images.githubusercontent.com/68660002/181499400-45d9d485-3920-4b05-a154-eb811eb14caf.JPG)
+* This page helps the user to create/ register as a new account.
+* It uses the _POST method to submit the data.
+* The data is submitted to the users table in the database.
 
 `welcome.php` -
 ![Screenshot (75)](https://user-images.githubusercontent.com/108669344/181469448-6612af15-6f8c-42e4-844b-cffd73b0eb38.png)
+* This page is used to make an entry to the diary of the user. It allows the user to add the current music he is listening to, the current book he is reading, the current tv show/ movie he is watched, or the current video game he played.
+* It is mandatory to add at least 1 media in order to post it to the feed.
+
 
 `feed.php` -
 ![Screenshot (74)](https://user-images.githubusercontent.com/108669344/181469127-6c954a93-1aa4-48ee-afd0-a450fc1a9575.png)
