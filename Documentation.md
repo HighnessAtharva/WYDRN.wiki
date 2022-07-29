@@ -93,31 +93,56 @@
 ![Screenshot (74)](https://user-images.githubusercontent.com/108669344/181469127-6c954a93-1aa4-48ee-afd0-a450fc1a9575.png)
 * It is the social feed page where the user will see all of his following user's activities.
 * The data is requested from the database and uses the _GET function.
+* The data is retrieved from the 'data' table.
 * The user can click the username of any of his following user and he will be redirected to that particular user's page.
 
 ### `followers.php` -
 ![followers](https://user-images.githubusercontent.com/68660002/181499439-0fdbae52-1d5c-46ed-8993-1ff7c6d91f90.JPG)
 * This page shows the followers of the selected user.
 * It uses the _POST function.
-* It retrieves the data from the users table in the database.
+* It retrieves the data from the 'social' table in the database.
 
 ### `following.php` -
 ![Screenshot (72)](https://user-images.githubusercontent.com/108669344/181469184-dc109834-7428-49c5-bca1-f15f8cafd74e.png)
+* This page shows the list of people that a particular user is following.
+* The page makes uses of _POST function.
+* The page fetches the data from the 'social' table in the database.
 
 ### `media_book.php` -
 ![Screenshot (83)](https://user-images.githubusercontent.com/108669344/181475924-bed40573-93c2-4a40-bdcc-ab519d84a93e.png)
+* This page shows non-duplicate books logged by the user in a grid/gallery form. On hovering on an item the date of logging is displayed.
+* The page makes use if the _GET function.
+* The page makes use of the Google Books API.
+* The data is fetched from the 'data' table.
+
 
 ### `media_movie.php` -
 ![Screenshot (84)](https://user-images.githubusercontent.com/108669344/181475943-018f0466-dd41-42dc-91fb-8ac1cf9870c8.png)
+* This page shows non-duplicate movies logged by the user in a grid/gallery form. On hovering on an item the date of logging is displayed.
+* The page makes use if the _GET function.
+* The page makes use of the TMDB(Television and Movie Database) API.
+* The data is fetched from the 'data' table.
 
 ### `media_music.php` -
 ![Screenshot (85)](https://user-images.githubusercontent.com/108669344/181476202-82e6232e-7157-434c-9aeb-b55287ebf3b7.png)
+* This page shows non-duplicate music logged by the user in a grid/gallery form. On hovering on an item the date of logging is displayed.
+* The page makes use if the _GET function.
+* The page makes use of the Last.FM API.
+* The data is fetched from the 'data' table.
 
 ### `media_tv.php` -
 ![Screenshot (86)](https://user-images.githubusercontent.com/108669344/181476234-948cd68c-aef3-4d83-a1f9-7dbcb18856ea.png)
+* This page shows non-duplicate tv shows logged by the user in a grid/gallery form. On hovering on an item the date of logging is displayed.
+* The page makes use if the _GET function.
+* The page makes use of the TMDB(Television and Movie Database) API.
+* The data is fetched from the 'data' table.
 
 ### `media_videogame.php` -
 ![Screenshot (87)](https://user-images.githubusercontent.com/108669344/181476305-569232dc-e1db-4f9a-9f93-29df43f4464a.png)
+* This page shows non-duplicate video-games logged by the user in a grid/gallery form. On hovering on an item the date of logging is displayed.
+* The page makes use if the _GET function.
+* The page makes use of the RAWG API.
+* The data is fetched from the 'data' table.
 
 ### `Browse/Books` - 
 ![book](https://user-images.githubusercontent.com/68660002/181501405-a4497041-3d22-4c63-bb13-2ccef3654ef7.JPG)
