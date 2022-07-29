@@ -146,18 +146,34 @@
 
 ### `Browse/Books` - 
 ![book](https://user-images.githubusercontent.com/68660002/181501405-a4497041-3d22-4c63-bb13-2ccef3654ef7.JPG)
+* This page is used to find information for any book searched by the user.
+* The page makes use of the _GET function.
+* The page makes use of the Google Books API.
+
 
 ### `Browse/Movies` -
 ![movie](https://user-images.githubusercontent.com/68660002/181501414-78cece88-3968-4e4a-b842-e9efe5ac7f30.JPG)
+* This page is used to find information for any Movie searched by the user.
+* The page makes use of the _GET function.
+* The page makes use of the TMDB(Television and Movie Database) API.
 
 ### `Browse/TV` -
 ![tv](https://user-images.githubusercontent.com/68660002/181501471-5beb6851-2bca-4c75-8c44-d98cbe4d372d.JPG)
+* This page is used to find information for any tv-show searched by the user.
+* The page makes use of the _GET function.
+* The page makes use of the TMDB(Television and Movie Database) API.
 
 ### `Browse/Albums` -
 ![album](https://user-images.githubusercontent.com/68660002/181501431-342cc569-82ff-4474-b753-bec1f1901e7f.JPG)
+* This page is used to find information for any album/music searched by the user.
+* The page makes use of the _GET function.
+* The page makes use of the Last.FM API.
 
 ### `Browse/Videogames` -
 ![game](https://user-images.githubusercontent.com/68660002/181501546-1879ecc3-2722-4dca-8d91-45063a58d205.JPG)
+* This page is used to find information for any video-game searched by the user.
+* The page makes use of the _GET function.
+* The page makes us of the RAWG API.
 
 ### `mutual_view.php` -
 ![mutual-view](https://user-images.githubusercontent.com/68660002/181499486-4c042f8a-2dfd-43a5-a81c-7adcdf770dd4.JPG)
