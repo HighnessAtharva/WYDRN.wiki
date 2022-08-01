@@ -47,9 +47,6 @@
 ### `WYDRN.php` -
 
 
-### `admin.php` -
-
-
 ### `clear.php` -
 
 
