@@ -210,3 +210,9 @@
 ### `Exports/csv_export.php` -
 
 ### `Exports/csv_import.php` -
+
+### `stats.php` -
+
+### `admin.php` -
+
+### `404 Error.php` -
