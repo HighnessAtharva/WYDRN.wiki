@@ -177,6 +177,11 @@
 
 ### `mutual_view.php` -
 ![mutual-view](https://user-images.githubusercontent.com/68660002/181499486-4c042f8a-2dfd-43a5-a81c-7adcdf770dd4.JPG)
+⦁	Music, books , movies and video games that are in common with other users can be seen on this page by the user. 
+⦁	User can arrive on this page by clicking the "mutual media" button on the profile of other users.
+⦁	This page uses _GET method.
+⦁	The data is fetched from the 'data' table
+
 
 ### `profile.php` -
 ![Screenshot (71)](https://user-images.githubusercontent.com/108669344/181469382-5c2dca2d-2eaa-4965-8a4b-06f0f70644d5.png)
