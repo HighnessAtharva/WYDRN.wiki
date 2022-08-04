@@ -201,7 +201,10 @@
 
 ### `submit_new.php` -
 ![pass-forgor](https://user-images.githubusercontent.com/68660002/181499521-2a75702c-0052-453f-b3c6-e667ba9f3c85.JPG)
-
+* The page displays single input field which requires user email address  to recieve the Password reset  link on.
+* On form submission it checks if the Email entered is registered with WYDRN Service and pushes an email if the Email is registered.
+* Page uses $_POST method to accept the input.
+* To verify if the Email is registered with WYDRN service, data is fetched from  'users' table.
 ### `delete_user.php` -
 ![delete-account](https://user-images.githubusercontent.com/68660002/181499545-7ebfe07d-2922-4237-bb5f-ab0a7382cb25.JPG)
 
