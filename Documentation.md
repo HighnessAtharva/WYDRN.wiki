@@ -185,6 +185,13 @@
 
 ### `profile.php` -
 ![Screenshot (71)](https://user-images.githubusercontent.com/108669344/181469382-5c2dca2d-2eaa-4965-8a4b-06f0f70644d5.png)
+* This page shows the profile of the user, and it checks if the user is logged in .It also shows the profile of the other user if the username is specified in the url.
+* $SESSION is used to check whether the user is logged in. 
+* The page uses _GET method to grab the user name from the database.
+* This page also shows the total followers, following and media count of the user, by fetching the data from the 'data' table.
+* Profile page of the other user displays the anchor tag  with the text "Follow" incase the user does not follow the other user.
+* Also, profile page of the other user displays the anchor tag with the text "unfollow" incase the user already follows the other user.
+
 
 ### `search_users.php` -
 ![Screenshot (78)](https://user-images.githubusercontent.com/108669344/181476400-855bd89f-46a9-48fb-8fcd-cee7f4c56b4f.png)
