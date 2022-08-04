@@ -205,20 +205,46 @@
 * On form submission it checks if the Email entered is registered with WYDRN Service and pushes an email if the Email is registered.
 * Page uses $_POST method to accept the input.
 * To verify if the Email is registered with WYDRN service, data is fetched from  'users' table.
+
 ### `delete_user.php` -
 ![delete-account](https://user-images.githubusercontent.com/68660002/181499545-7ebfe07d-2922-4237-bb5f-ab0a7382cb25.JPG)
+* Page asks user for the confirmation in order to delete the user's account.
+* Also does the page warn user that once the account is deleted ,it cannot be undone.
+
 
 ### `diary.php` -
 ![Screenshot (80)](https://user-images.githubusercontent.com/108669344/181476451-817c06c2-7c94-4882-83f9-4a30fab3fc4e.png)
+* The diary page show users a log of entries on WYDRN.
+* Order in which the entries are shown is of most recent to last recent grouped by date. 
+* The data is shown in a tabular manner. 
+* This page also provides a convinience to the user by allowing them to filter the entries on the basis of their desired dates.
+* Page uses $_POST method to accept the desired date from the user. 
+* After selecting a date and clicking on the "Filter by date" button user can eaisly access the entries of the selected date.
+* The data displayed is fetched from the table 'data' in the database.
+* Each page has a limit of displaying 10 entries only.
+* Pagination is also added at the bottom of the page using gridcontainer, in order to show the pagination row and manual input box next to each other.
 
 ### `diary_date.php` -
 ![diary-date](https://user-images.githubusercontent.com/68660002/181499583-cbdbea76-b1ce-4b84-8301-193d8e6bba02.JPG)
+* This page shows the filtered results after the user applies date filter in the diary.
+* Data displayed in fetched from the 'data' table in the database. 
+* A POST Request is made when user clicks the button that forwards them to this page and data is picked based on the date submitted. 
 
 ### `edit_profile.php` -
 ![Screenshot (81)](https://user-images.githubusercontent.com/108669344/181476493-f16d9710-da5f-4025-87ef-b0ec80803b47.png)
+* User from this page can change/update profile picture and background banner.
+* The page uses POST method to accept the file which is to be uploaded only in the ".png, .jpg, .jpeg, image/png, image/jpg, image/jpeg, .gif" formats.
+* Maximum size is 1MB for profile picture and the background banner.
+* User can click on "Update profile " button to update the selected file as a profile photo or background banner.
+* "move_uploaded_file" function is used to move the profile picture into database, also "unlink()" function is used to delete the previous file from the database automatically.
 
 ### `import_export.php` -
 ![Screenshot (90)](https://user-images.githubusercontent.com/108669344/181505067-c9f6e353-9e8f-4459-9c74-3c900d677ac5.png)
+* This page allows user to import/export data in csv and export as csv as well as a pdf.
+* There are 3 seperate buttons:
+   1) To import a csv
+   2) To export a csv
+   3) To export a pdf.
 
 ### `Exports/pdf.php` -
 
