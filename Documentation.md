@@ -195,6 +195,9 @@
 
 ### `search_users.php` -
 ![Screenshot (78)](https://user-images.githubusercontent.com/108669344/181476400-855bd89f-46a9-48fb-8fcd-cee7f4c56b4f.png)
+* From this page user can search another users to follow and connect with.
+* The page uses $_POST method to accept the input by the user.
+* The results are fetched from the 'users' table and displayed.
 
 ### `submit_new.php` -
 ![pass-forgor](https://user-images.githubusercontent.com/68660002/181499521-2a75702c-0052-453f-b3c6-e667ba9f3c85.JPG)
