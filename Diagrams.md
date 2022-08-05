@@ -1,3 +1,4 @@
 ## Project Walkthrough
-![WYDRN Walkthrough - July 2022](https://user-images.githubusercontent.com/68660002/181445333-d0eefaa9-8bf2-4e51-8a6c-dd847d95b272.png)
+![diagram](https://user-images.githubusercontent.com/72355546/183105539-8a9516ab-d9c8-412a-8979-bda9b963966a.png)
+
 
