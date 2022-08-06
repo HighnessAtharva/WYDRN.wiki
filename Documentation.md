@@ -9,9 +9,6 @@
 - Attach a screenshot of the page for each of the following before writing the documentation for it.  
 
 
-### `error.php` -
-
-
 ### `follow.php` -
 
 
@@ -255,5 +252,7 @@
 ### `stats.php` -
 
 ### `admin.php` -
+
+### `about.php` -
 
 ### `404 Error.php` -
