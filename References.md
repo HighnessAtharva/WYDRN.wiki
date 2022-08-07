@@ -17,3 +17,5 @@
 [GIT UNDO](https://stackoverflow.com/questions/1616957/how-do-you-roll-back-reset-a-git-repository-to-a-particular-commit)
 
 [Sweet Alerts - Used on Login, SignUp and Welcome pages](https://sweetalert.js.org/guides/#getting-started)
+
+[Writing Test Cases](https://www.guru99.com/test-case.html)
