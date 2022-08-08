@@ -12,9 +12,6 @@
 ### `follow.php` -
 
 
-### `footer.php` -
-
-
 ### `functions.php` -
 
 
