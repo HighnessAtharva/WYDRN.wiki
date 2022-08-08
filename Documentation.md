@@ -10,45 +10,78 @@
 
 
 ### `follow.php` -
+* This page does not show any output but it performs critical tasks when some links are clicked. Like.
+* From the profile page, users can follow/unfollow other users. Adds a new row to the social table with the follower and followed username.
 
 
 ### `functions.php` -
+* This page does not show any output but it performs critical tasks when some links are clicked. The functions performed are:
+1. Checks if a user is logged in and is valid. If yes, redirects to the login page. Important to start the session in order to perform the check_login function. Use session_start(); in pages that you wish to use this function.
+2. Generates a random 5 to 20-digit number that is to be used to generate dynamic userIDs
+3. Sends an Email requesting verification of the account to the recipient.
+4. Sends an Email with Reset Password Link.
+5. Returns whether a user account is verified or not.
+6. Sets a user account is verified or not.
+7. Checks whether a user is active or not.
+8. Sets a user account status as active and inactive.
+9. Used to pass the datetime and return a printable and user-friendly datetime format D:M:Y H:M:AM/PM.
+10. Get total mutual media count between two users.
 
 
 ### `header.php` -
-
-
+* This page does not show any output but it performs critical tasks when some links are clicked. The function performed is:
+* Sets the Header Navbar for all the pages.
 
 
 ### `logout.php` -
-
+* This page does not show any output but it performs critical tasks when some links are clicked. The function performed is:
+* Logs out the user. Redirects to the login page and clears the session.
 
 ### `search_users_ajax.php` -
-
+* This page does not show any output but it performs critical tasks when some links are clicked. The function performed is:
+*  Display data from the database Asynchronously on the search_users page.
 
 ### `delete_user_confirm.php` -
-
+* This page does not show any output but it performs critical tasks when some links are clicked. The function performed is:
+* Checks if a user has Logged IN and if so, Deletes the user data from the database.
 
 ### `reset_pass.php` -
+* This page does not show any output but it performs critical tasks when some links are clicked. The function performed is:
+* Upon Clicking the Link, user arrives to reset pass page and is asked to enter a new password. This page asks the User to Enter the New password. 
+ * 1) send_reset_link.php (Sends the Reset Link) 
+ * 2) reset_pass.php (Upon Clicking the Link, user arrives here and is asked to enter a new password
+ * 3) submit_new.php (Logic to update the database with the new password)
 
 
 ### `send_reset_link.php` -
-
+* This page does not show any output but it performs critical tasks when some links are clicked. The function performed is:
+* Displays Single Input Field asking user to enter an Email to Recieve the Password Link On.
+ * On Form Submission It checks if the Email Entered is Registered with WYDRN Service and pushes an email if yes. 
+ * 1) send_reset_link.php (Sends the Reset Link)
+ * 2) reset_pass.php (Upon Clicking the Link, user arrives here and is asked to enter a new password)
+ * 3) submit_new.php (Logic to update the database with the new password)
 
 ### `verify.php` -
-
+* This page does not show any output but it performs critical tasks when some links are clicked. The function performed is:
+* Sends an email to the user with a link to view the form to reset their password.
 
 ### `WYDRN.php` -
-
+* This page does not show any output but it performs critical tasks when some links are clicked. The functions performed are:
+* STANDARDIZES USER INPUT IN PROPER FORMAT AND INSERTS INTO THE DATABASE. IF ALL FIELDS ARE EMPTY, INSERTS NOTHING AND DISPLAYS APPROPRIATE MESSAGE ON THE PROFILE CARD
+ * - IF AT LEAST ONE OF THE FIELDS IS NOT EMPTY, INSERTS INTO THE DATABASE.
+ * - DISPLAYS THE LATEST DATA FROM THE DATABASE ON THE PROFILE PAGE. 
+ * - THIS IS THE MAIN DEPENDENCY OF PROFILE.PHP
 
 ### `clear.php` -
-
+* This page does not show any output but it performs critical tasks when some links are clicked. The function performed is:
+* Clears the users' profile page by inserting a blank row in the Database.
 
 ### `download_csv.php` -
-
+* This page does not show any output but it performs critical tasks when some links are clicked. The function performed is:
+* Programatically dumps the Database for the user into a CSV and prompts a download window so that CSV can be downloaded on local machine of the user.
 
 ### `upload_csv.php` -
-
+* This page does not show any output but it performs critical tasks when some links are clicked. The function performed is:
 
 ### `login.php` -
 ![Screenshot (69)](https://user-images.githubusercontent.com/108669344/181469259-40d7ca0e-1ff4-4974-b122-8ae8efebeb1a.png)
@@ -241,12 +274,22 @@
    3) To export a pdf.
 
 ### `Exports/pdf.php` -
+* This page does not show any output but it performs critical tasks when some links are clicked. The function performed is:
+* Utility Export tool allowing the user to export the data to pdf in tabular format along with datetime and recorded activity from the databse. The user must be logged in to do so. 
 
 ### `Exports/csv_export.php` -
+![Screenshot (91)](https://user-images.githubusercontent.com/108669344/183403343-e12e15c2-ffdb-441f-8f08-8b0c59d65c9f.png)
+* This page shows tabular data of the users from the database.
+* This Page makes use of the _GET function.
 
 ### `Exports/csv_import.php` -
+![Screenshot (92)](https://user-images.githubusercontent.com/108669344/183403374-9d1bee71-3591-4659-b86f-a35354e2006b.png)
+* ALLOW USER TO IMPORT DATA FROM EXPORTED CSV. DATA IS PROCESSED AND STORED IN THE DATABASE. THE USER MUST BE LOGGED IN TO DO SO. 
+
 
 ### `stats.php` -
+![Screenshot (93)](https://user-images.githubusercontent.com/108669344/183403880-cc886677-eb45-4576-8396-27467f2e6c96.png)
+* SHOW STATS OF A USER SUCH AS BIFURCATION OF ACTIVITIES, NUMBER OF ACTIVITIES, WEEKLY AND YEARLY LOGGED ITEMS etc.
 
 ### `admin.php` -
 
