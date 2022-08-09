@@ -1,13 +1,4 @@
-# Walkthrough 
-
-## Instructions
-- Note the features and the functionalities provided by each of these web-pages in detail. 
-- Mention the type of request that is made (GET/POST), the forms that are attached, the button links, navigation. 
-- Also mention whether data is being requested or submitted to the server for each of these pages. 
-- If data is being submitted to the server mention the table->column name. Write about the APIs used. 
-- Try to be as detailed as possible. Write from a developer PoV. 
-- Attach a screenshot of the page for each of the following before writing the documentation for it.  
-
+# Walkthrough   
 
 ### `follow.php` -
 * This page does not show any output but it performs critical tasks when some links are clicked. Like.
