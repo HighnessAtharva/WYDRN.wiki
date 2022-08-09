@@ -292,7 +292,18 @@
 * SHOW STATS OF A USER SUCH AS BIFURCATION OF ACTIVITIES, NUMBER OF ACTIVITIES, WEEKLY AND YEARLY LOGGED ITEMS etc.
 
 ### `admin.php` -
+* All the adminstrative functions such as member count, member deletion and member data/authorization will be displayed here.
+![Screenshot (94)](https://user-images.githubusercontent.com/108669344/183587338-7e556384-2292-47ad-9bd6-820970af89d2.png)
+* This Section of the page shows the website's total stats.
+![Screenshot (95)](https://user-images.githubusercontent.com/108669344/183587383-eb3475d2-ade8-4a14-bae5-7a2822058185.png)
+* This section of the page shows all the users registered on the website and allows the admin to view and also delete the user.
+![Screenshot (96)](https://user-images.githubusercontent.com/108669344/183587415-680ce82e-a109-47c3-b214-e9b771b1895b.png)
+* This page is displayed whenever an Unauthorized user tries to access the admin page.
+
 
 ### `about.php` -
 
 ### `404 Error.php` -
+![Screenshot (97)](https://user-images.githubusercontent.com/108669344/183587469-cf81cfff-4af1-4c27-98ba-5bb6d4550ffe.png)
+* This page is displayed whenever there is any error or bug while displaying or accessing any page or content on the website.
+
