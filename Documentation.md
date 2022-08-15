@@ -132,7 +132,7 @@
 * The page makes use if the _GET function.
 * The page makes use of the Google Books API.
 * The data is fetched from the 'data' table.
-
+* The user can sort the data on the basis of various parameters such as Added date(Newest to oldest or oldest to newest) Release date(Newest to oldest or oldest to Newest) and also alphabetically(A-Z or Z-A).
 
 ### `media_movie.php` -
 ![Screenshot (84)](https://user-images.githubusercontent.com/108669344/181475943-018f0466-dd41-42dc-91fb-8ac1cf9870c8.png)
@@ -140,6 +140,7 @@
 * The page makes use if the _GET function.
 * The page makes use of the TMDB(Television and Movie Database) API.
 * The data is fetched from the 'data' table.
+* The user can sort the data on the basis of various parameters such as Added date(Newest to oldest or oldest to newest) Release date(Newest to oldest or oldest to Newest) and also alphabetically(A-Z or Z-A).
 
 ### `media_music.php` -
 ![Screenshot (85)](https://user-images.githubusercontent.com/108669344/181476202-82e6232e-7157-434c-9aeb-b55287ebf3b7.png)
@@ -147,6 +148,7 @@
 * The page makes use if the _GET function.
 * The page makes use of the Last.FM API.
 * The data is fetched from the 'data' table.
+* The user can sort the data on the basis of various parameters such as Added date(Newest to oldest or oldest to newest) Release date(Newest to oldest or oldest to Newest) and also alphabetically(A-Z or Z-A).
 
 ### `media_tv.php` -
 ![Screenshot (86)](https://user-images.githubusercontent.com/108669344/181476234-948cd68c-aef3-4d83-a1f9-7dbcb18856ea.png)
@@ -154,6 +156,7 @@
 * The page makes use if the _GET function.
 * The page makes use of the TMDB(Television and Movie Database) API.
 * The data is fetched from the 'data' table.
+* The user can sort the data on the basis of various parameters such as Added date(Newest to oldest or oldest to newest) Release date(Newest to oldest or oldest to Newest) and also alphabetically(A-Z or Z-A).
 
 ### `media_videogame.php` -
 ![Screenshot (87)](https://user-images.githubusercontent.com/108669344/181476305-569232dc-e1db-4f9a-9f93-29df43f4464a.png)
@@ -216,10 +219,11 @@
 * From this page user can search another users to follow and connect with.
 * The page uses $_POST method to accept the input by the user.
 * The results are fetched from the 'users' table and displayed.
+* The page has function to sort the users on various parameters like most number of followers, most active user.
 
 ### `submit_new.php` -
 ![pass-forgor](https://user-images.githubusercontent.com/68660002/181499521-2a75702c-0052-453f-b3c6-e667ba9f3c85.JPG)
-* The page displays single input field which requires user email address  to recieve the Password reset  link on.
+* The page displays single input field which requires user email address  to receive the Password reset  link on.
 * On form submission it checks if the Email entered is registered with WYDRN Service and pushes an email if the Email is registered.
 * Page uses $_POST method to accept the input.
 * To verify if the Email is registered with WYDRN service, data is fetched from  'users' table.
