@@ -58,10 +58,10 @@
 
 ### `WYDRN.php` -
 * This page does not show any output but it performs critical tasks when some links are clicked. The functions performed are:
-* STANDARDIZES USER INPUT IN PROPER FORMAT AND INSERTS INTO THE DATABASE. IF ALL FIELDS ARE EMPTY, INSERTS NOTHING AND DISPLAYS APPROPRIATE MESSAGE ON THE PROFILE CARD
- * - IF AT LEAST ONE OF THE FIELDS IS NOT EMPTY, INSERTS INTO THE DATABASE.
- * - DISPLAYS THE LATEST DATA FROM THE DATABASE ON THE PROFILE PAGE. 
- * - THIS IS THE MAIN DEPENDENCY OF PROFILE.PHP
+* Standardizes user input in proper format and inserts into the database. If all fields are empty, inserts nothing and displays appropriate message on the profile card
+ * - If at least one of the fields is not empty, inserts into the database.
+ * - Displays the latest data from the database on the profile page. 
+ * - This is the main dependency of profile.php
 
 ### `clear.php` -
 * This page does not show any output but it performs critical tasks when some links are clicked. The function performed is:
@@ -280,12 +280,12 @@
 
 ### `Exports/csv_import.php` -
 ![Screenshot (92)](https://user-images.githubusercontent.com/108669344/183403374-9d1bee71-3591-4659-b86f-a35354e2006b.png)
-* ALLOW USER TO IMPORT DATA FROM EXPORTED CSV. DATA IS PROCESSED AND STORED IN THE DATABASE. THE USER MUST BE LOGGED IN TO DO SO. 
+* Allow user to import data from exported csv. Data is processed and stored in the database. The user must be logged in to do so. 
 
 
 ### `stats.php` -
 ![Screenshot (93)](https://user-images.githubusercontent.com/108669344/183403880-cc886677-eb45-4576-8396-27467f2e6c96.png)
-* SHOW STATS OF A USER SUCH AS BIFURCATION OF ACTIVITIES, NUMBER OF ACTIVITIES, WEEKLY AND YEARLY LOGGED ITEMS etc.
+* Show stats of a user such as bifurcation of activities, number of activities, weekly and yearly logged items etc.
 
 ### `admin.php` -
 * All the adminstrative functions such as member count, member deletion and member data/authorization will be displayed here.
