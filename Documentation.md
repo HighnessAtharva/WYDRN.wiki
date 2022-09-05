@@ -1,13 +1,13 @@
 # Walkthrough   
 
 ### `follow.php` -
-* This page does not show any output but it performs critical tasks when some links are clicked. Like.
+* This file performs only backend functions and does not include any markup.
 * From the profile page, users can follow/unfollow other users. Adds a new row to the social table with the follower and followed username.
 
 
 ### `functions.php` -
-* This page does not show any output but it performs critical tasks when some links are clicked. The functions performed are:
-1. Checks if a user is logged in and is valid. If yes, redirects to the login page. Important to start the session in order to perform the check_login function. Use session_start(); in pages that you wish to use this function.
+* This file performs only backend functions and does not include any markup.
+1. Checks if a user is logged in and is valid. If yes, redirects to the login page. Important to start the session to perform the check_login function. Use session_start(); in pages that you wish to use this function.
 2. Generates a random 5 to 20-digit number that is to be used to generate dynamic userIDs
 3. Sends an Email requesting verification of the account to the recipient.
 4. Sends an Email with Reset Password Link.
@@ -20,24 +20,24 @@
 
 
 ### `header.php` -
-* This page does not show any output but it performs critical tasks when some links are clicked. The function performed is:
+* This file is responsible for showing the navbar at the top of every page once the user is logged in. It shows the user profile pic, the site logo, and the navigation items along with the respective dropdowns.
 * Sets the Header Navbar for all the pages.
 
 
 ### `logout.php` -
-* This page does not show any output but it performs critical tasks when some links are clicked. The function performed is:
+* This file performs only backend functions and does not include any markup.
 * Logs out the user. Redirects to the login page and clears the session.
 
 ### `search_users_ajax.php` -
-* This page does not show any output but it performs critical tasks when some links are clicked. The function performed is:
+* This file performs only backend functions and does not include any markup.
 *  Display data from the database Asynchronously on the search_users page.
 
 ### `delete_user_confirm.php` -
-* This page does not show any output but it performs critical tasks when some links are clicked. The function performed is:
+* This file performs only backend functions and does not include any markup.
 * Checks if a user has Logged IN and if so, Deletes the user data from the database.
 
 ### `reset_pass.php` -
-* This page does not show any output but it performs critical tasks when some links are clicked. The function performed is:
+* This file performs only backend functions and does not include any markup.
 * Upon Clicking the Link, user arrives to reset pass page and is asked to enter a new password. This page asks the User to Enter the New password. 
  * 1) send_reset_link.php (Sends the Reset Link) 
  * 2) reset_pass.php (Upon Clicking the Link, user arrives here and is asked to enter a new password
@@ -45,34 +45,34 @@
 
 
 ### `send_reset_link.php` -
-* This page does not show any output but it performs critical tasks when some links are clicked. The function performed is:
-* Displays Single Input Field asking user to enter an Email to Recieve the Password Link On.
+* This file performs only backend functions and does not include any markup.
+* Displays Single Input Field asking user to enter an Email to receive the Password Link On.
  * On Form Submission It checks if the Email Entered is Registered with WYDRN Service and pushes an email if yes. 
  * 1) send_reset_link.php (Sends the Reset Link)
  * 2) reset_pass.php (Upon Clicking the Link, user arrives here and is asked to enter a new password)
  * 3) submit_new.php (Logic to update the database with the new password)
 
 ### `verify.php` -
-* This page does not show any output but it performs critical tasks when some links are clicked. The function performed is:
+* This file performs only backend functions and does not include any markup.
 * Sends an email to the user with a link to view the form to reset their password.
 
 ### `WYDRN.php` -
-* This page does not show any output but it performs critical tasks when some links are clicked. The functions performed are:
+* This file performs only backend functions and does not include any markup.
 * Standardizes user input in proper format and inserts into the database. If all fields are empty, inserts nothing and displays appropriate message on the profile card
  * - If at least one of the fields is not empty, inserts into the database.
  * - Displays the latest data from the database on the profile page. 
  * - This is the main dependency of profile.php
 
 ### `clear.php` -
-* This page does not show any output but it performs critical tasks when some links are clicked. The function performed is:
+* This file performs only backend functions and does not include any markup.
 * Clears the users' profile page by inserting a blank row in the Database.
 
 ### `download_csv.php` -
-* This page does not show any output but it performs critical tasks when some links are clicked. The function performed is:
-* Programatically dumps the Database for the user into a CSV and prompts a download window so that CSV can be downloaded on local machine of the user.
+* This file performs only backend functions and does not include any markup.
+* Programmatically dumps the Database for the user into a CSV and prompts a download window so that CSV can be downloaded on local machine of the user.
 
 ### `upload_csv.php` -
-* This page does not show any output but it performs critical tasks when some links are clicked. The function performed is:
+* This file performs only backend functions and does not include any markup.
 
 ### `login.php` -
 ![Screenshot (69)](https://user-images.githubusercontent.com/108669344/181469259-40d7ca0e-1ff4-4974-b122-8ae8efebeb1a.png)
@@ -91,12 +91,12 @@
 * This page helps the user to create/ register as a new account.
 * The page uses POST request method to send the data from the user input to the server.
 * The data is submitted to the users table in the database.
-* After creating the new account the user is redirected to the login.php page to log in into his account.
+* After creating the new account, the user is redirected to the login.php page to log in into his account.
 
 ### `welcome.php` -
 ![Screenshot (75)](https://user-images.githubusercontent.com/108669344/181469448-6612af15-6f8c-42e4-844b-cffd73b0eb38.png)
 * This page is used to make an entry to the diary of the user. It allows the user to add the current music he is listening to, the current book he is reading, the current tv show/ movie he is watched, or the current video game he played.
-* It is mandatory to add at least 1 media in order to post it to the feed.
+* It is mandatory to add at least 1 media to post it to the feed.
 * The page uses POST request method to send the data from the user input to the server.
 * The data is sent to the 'data' table
     1. Music is sent to 'album' and 'artist' column in the table.
@@ -109,10 +109,10 @@
 
 ### `feed.php` -
 ![Screenshot (74)](https://user-images.githubusercontent.com/108669344/181469127-6c954a93-1aa4-48ee-afd0-a450fc1a9575.png)
-* It is the social feed page where the user will see all of his following user's activities.
+* It is the social feed page where the user will see all the activities posted by members they follow.
 * The data is requested from the database and uses the _GET function.
 * The data is retrieved from the 'data' table.
-* The user can click the username of any of his following user and he will be redirected to that particular user's page.
+* The user can click the username of any of his following user and he will be redirected to that user’s page.
 
 ### `followers.php` -
 ![followers](https://user-images.githubusercontent.com/68660002/181499439-0fdbae52-1d5c-46ed-8993-1ff7c6d91f90.JPG)
@@ -144,7 +144,7 @@
 
 ### `media_music.php` -
 ![Screenshot (85)](https://user-images.githubusercontent.com/108669344/181476202-82e6232e-7157-434c-9aeb-b55287ebf3b7.png)
-* This page shows non-duplicate music logged by the user in a grid/gallery form. On hovering on an item the date of logging is displayed.
+* This page shows non-duplicate music logged by the user in a grid/gallery form. On hovering on an item, the date of logging is displayed.
 * A GET Request method is used on this page.
 * The page makes use of the Last.FM API.
 * The data is fetched from the 'data' table.
@@ -152,15 +152,15 @@
 
 ### `media_tv.php` -
 ![Screenshot (86)](https://user-images.githubusercontent.com/108669344/181476234-948cd68c-aef3-4d83-a1f9-7dbcb18856ea.png)
-* This page shows non-duplicate tv shows logged by the user in a grid/gallery form. On hovering on an item the date of logging is displayed.
+* This page shows non-duplicate tv shows logged by the user in a grid/gallery form. On hovering on an item, the date of logging is displayed.
 * A GET Request method is used on this page.
 * The page makes use of the TMDB(Television and Movie Database) API.
 * The data is fetched from the 'data' table.
-* The user can sort the data on the basis of various parameters such as Added date(Newest to oldest or oldest to newest) Release date(Newest to oldest or oldest to Newest) and also alphabetically(A-Z or Z-A).
+* The user can sort the data on the basis of various parameters such as Added date (Newest to oldest or oldest to newest) Release date(Newest to oldest or oldest to Newest) and also alphabetically(A-Z or Z-A).
 
 ### `media_videogame.php` -
 ![Screenshot (87)](https://user-images.githubusercontent.com/108669344/181476305-569232dc-e1db-4f9a-9f93-29df43f4464a.png)
-* This page shows non-duplicate video-games logged by the user in a grid/gallery form. On hovering on an item the date of logging is displayed.
+* This page shows non-duplicate videogames logged by the user in a grid/gallery form. On hovering on an item, the date of logging is displayed.
 * A GET Request method is used on this page.
 * The page makes use of the RAWG API.
 * The data is fetched from the 'data' table.
@@ -192,13 +192,13 @@
 
 ### `Browse/Videogames` -
 ![game](https://user-images.githubusercontent.com/68660002/181501546-1879ecc3-2722-4dca-8d91-45063a58d205.JPG)
-* This page is used to find information for any video-game searched by the user.
+* This page is used to find information for any videogame searched by the user.
 * The page makes use of the _GET function.
 * The page makes us of the RAWG API.
 
 ### `mutual_view.php` -
 ![mutual-view](https://user-images.githubusercontent.com/68660002/181499486-4c042f8a-2dfd-43a5-a81c-7adcdf770dd4.JPG)
-* Music, books , movies, video games & TV Shows that are in common with other users can be seen on this page by the user. 
+* Music, books, movies, video games & TV Shows that are in common with other users can be seen on this page by the user. 
 * User can arrive on this page by clicking the "mutual media" button on the profile of other users.
 * This page uses _GET method.
 * The data is fetched from the 'data' table
@@ -206,32 +206,32 @@
 
 ### `profile.php` -
 ![Screenshot (71)](https://user-images.githubusercontent.com/108669344/181469382-5c2dca2d-2eaa-4965-8a4b-06f0f70644d5.png)
-* This page shows the profile of the user, and it checks if the user is logged in .It also shows the profile of the other user if the username is specified in the url.
+* This page shows the profile of the user, and it checks if the user is logged in. It also shows the profile of the other user if the username is specified in the url.
 * $SESSION is used to check whether the user is logged in. 
-* The page uses _GET method to grab the user name from the database.
+* The page uses _GET method to grab the username from the database.
 * This page also shows the total followers, following and media count of the user, by fetching the data from the 'data' table.
-* Profile page of the other user displays the anchor tag  with the text "Follow" incase the user does not follow the other user.
+* Profile page of the other user displays the anchor tag with the text "Follow" incase the user does not follow the other user.
 * Also, profile page of the other user displays the anchor tag with the text "unfollow" incase the user already follows the other user.
 
 
 ### `search_users.php` -
 ![Screenshot (78)](https://user-images.githubusercontent.com/108669344/181476400-855bd89f-46a9-48fb-8fcd-cee7f4c56b4f.png)
-* From this page user can search another users to follow and connect with.
+* From this page user can search other users to follow and connect with.
 * The page uses POST request method to send the data from the user input to the server.
 * The results are fetched from the 'users' table and displayed.
-* The page has function to sort the users on various parameters like most number of followers, most active user.
+* The page has function to sort the users on various parameters like the greatest number of followers, most active user.
 
 ### `submit_new.php` -
 ![pass-forgor](https://user-images.githubusercontent.com/68660002/181499521-2a75702c-0052-453f-b3c6-e667ba9f3c85.JPG)
-* The page displays single input field which requires user email address  to receive the Password reset  link on.
+* The page displays single input field which requires user email address to receive the Password reset  link on.
 * On form submission it checks if the Email entered is registered with WYDRN Service and pushes an email if the Email is registered.
 * The page uses POST request method to send the data from the user input to the server.
-* To verify if the Email is registered with WYDRN service, data is fetched from  'users' table.
+* To verify if the Email is registered with WYDRN service, data is fetched from ‘users' table.
 
 ### `delete_user.php` -
 ![delete-account](https://user-images.githubusercontent.com/68660002/181499545-7ebfe07d-2922-4237-bb5f-ab0a7382cb25.JPG)
-* Page asks user for the confirmation in order to delete the user's account.
-* Also does the page warn user that once the account is deleted ,it cannot be undone.
+* Page asks user for the confirmation to delete the user's account.
+* Also does the page warn user that once the account is deleted, it cannot be undone.
 
 
 ### `diary.php` -
@@ -239,12 +239,12 @@
 * The diary page show users a log of entries on WYDRN.
 * Order in which the entries are shown is of most recent to last recent grouped by date. 
 * The data is shown in a tabular manner. 
-* This page also provides a convinience to the user by allowing them to filter the entries on the basis of their desired dates.
+* This page also provides a convenience to the user by allowing them to filter the entries on the basis of their desired dates.
 * The page uses POST request method to send the data from the user input to the server.
-* After selecting a date and clicking on the "Filter by date" button user can eaisly access the entries of the selected date.
+* After selecting a date and clicking on the "Filter by date" button user can easily access the entries of the selected date.
 * The data displayed is fetched from the table 'data' in the database.
 * Each page has a limit of displaying 10 entries only.
-* Pagination is also added at the bottom of the page using gridcontainer, in order to show the pagination row and manual input box next to each other.
+* Pagination is also added at the bottom of the page using grid container, in order to show the pagination row and manual input box next to each other.
 
 ### `diary_date.php` -
 ![diary-date](https://user-images.githubusercontent.com/68660002/181499583-cbdbea76-b1ce-4b84-8301-193d8e6bba02.JPG)
@@ -264,14 +264,14 @@
 ### `import_export.php` -
 ![Screenshot (90)](https://user-images.githubusercontent.com/108669344/181505067-c9f6e353-9e8f-4459-9c74-3c900d677ac5.png)
 * This page allows user to import/export data in csv and export as csv as well as a pdf.
-* There are 3 seperate buttons:
+* There are 3 separate buttons:
    1) To import a csv
    2) To export a csv
    3) To export a pdf.
 
 ### `Exports/pdf.php` -
-* This page does not show any output but it performs critical tasks when some links are clicked. The function performed is:
-* Utility Export tool allowing the user to export the data to pdf in tabular format along with datetime and recorded activity from the databse. The user must be logged in to do so. 
+* This file performs only backend functions and does not include any markup.
+* Utility Export tool allowing the user to export the data to pdf in tabular format along with datetime and recorded activity from the database. The user must be logged in to do so. 
 
 ### `Exports/csv_export.php` -
 ![Screenshot (91)](https://user-images.githubusercontent.com/108669344/183403343-e12e15c2-ffdb-441f-8f08-8b0c59d65c9f.png)
@@ -288,7 +288,7 @@
 * Show stats of a user such as bifurcation of activities, number of activities, weekly and yearly logged items etc.
 
 ### `admin.php` -
-* All the adminstrative functions such as member count, member deletion and member data/authorization will be displayed here.
+* All the administrative functions such as member count, member deletion and member data/authorization will be displayed here.
 ![Screenshot (94)](https://user-images.githubusercontent.com/108669344/183587338-7e556384-2292-47ad-9bd6-820970af89d2.png)
 * This Section of the page shows the website's total stats.
 ![Screenshot (95)](https://user-images.githubusercontent.com/108669344/183587383-eb3475d2-ade8-4a14-bae5-7a2822058185.png)
