@@ -77,7 +77,7 @@
 ### `login.php` -
 ![Screenshot (69)](https://user-images.githubusercontent.com/108669344/181469259-40d7ca0e-1ff4-4974-b122-8ae8efebeb1a.png)
 * It is the Login page for the app and checks for the information provided by the user.
-* It uses the _POST method
+* The page uses POST request method to send the data from the user input to the server.
 * It sends data to the users table in the database and checks for user_name and password in the database.
 * The password encryption function used is B_CRYPT() and encodes it.
 * The login button checks for the information and if correct redirects the user to the profile.php page.
@@ -89,7 +89,7 @@
 ### `signup.php` -
 ![signup](https://user-images.githubusercontent.com/68660002/181499400-45d9d485-3920-4b05-a154-eb811eb14caf.JPG)
 * This page helps the user to create/ register as a new account.
-* It uses the _POST method to submit the data.
+* The page uses POST request method to send the data from the user input to the server.
 * The data is submitted to the users table in the database.
 * After creating the new account the user is redirected to the login.php page to log in into his account.
 
@@ -97,7 +97,7 @@
 ![Screenshot (75)](https://user-images.githubusercontent.com/108669344/181469448-6612af15-6f8c-42e4-844b-cffd73b0eb38.png)
 * This page is used to make an entry to the diary of the user. It allows the user to add the current music he is listening to, the current book he is reading, the current tv show/ movie he is watched, or the current video game he played.
 * It is mandatory to add at least 1 media in order to post it to the feed.
-* The page uses the _POST method to submit the data to the database.
+* The page uses POST request method to send the data from the user input to the server.
 * The data is sent to the 'data' table
     1. Music is sent to 'album' and 'artist' column in the table.
     2. TV-Show is sent to 'tv' column and platform is sent to 'streaming' columns respectively. 
@@ -117,19 +117,19 @@
 ### `followers.php` -
 ![followers](https://user-images.githubusercontent.com/68660002/181499439-0fdbae52-1d5c-46ed-8993-1ff7c6d91f90.JPG)
 * This page shows the followers of the selected user.
-* It uses the _POST function.
+* The page uses GET request method to determine which user’s data is being fetched from the DB
 * It retrieves the data from the 'social' table in the database.
 
 ### `following.php` -
 ![Screenshot (72)](https://user-images.githubusercontent.com/108669344/181469184-dc109834-7428-49c5-bca1-f15f8cafd74e.png)
 * This page shows the list of people that a particular user is following.
-* The page makes uses of _POST function.
+* The page uses GET request method to determine which user’s data is being fetched from the DB
 * The page fetches the data from the 'social' table in the database.
 
 ### `media_book.php` -
 ![Screenshot (83)](https://user-images.githubusercontent.com/108669344/181475924-bed40573-93c2-4a40-bdcc-ab519d84a93e.png)
 * This page shows non-duplicate books logged by the user in a grid/gallery form. On hovering on an item the date of logging is displayed.
-* The page makes use if the _GET function.
+* A GET Request method is used on this page.
 * The page makes use of the Google Books API.
 * The data is fetched from the 'data' table.
 * The user can sort the data on the basis of various parameters such as Added date(Newest to oldest or oldest to newest) Release date(Newest to oldest or oldest to Newest) and also alphabetically(A-Z or Z-A).
@@ -137,7 +137,7 @@
 ### `media_movie.php` -
 ![Screenshot (84)](https://user-images.githubusercontent.com/108669344/181475943-018f0466-dd41-42dc-91fb-8ac1cf9870c8.png)
 * This page shows non-duplicate movies logged by the user in a grid/gallery form. On hovering on an item the date of logging is displayed.
-* The page makes use if the _GET function.
+* A GET Request method is used on this page.
 * The page makes use of the TMDB(Television and Movie Database) API.
 * The data is fetched from the 'data' table.
 * The user can sort the data on the basis of various parameters such as Added date(Newest to oldest or oldest to newest) Release date(Newest to oldest or oldest to Newest) and also alphabetically(A-Z or Z-A).
@@ -145,7 +145,7 @@
 ### `media_music.php` -
 ![Screenshot (85)](https://user-images.githubusercontent.com/108669344/181476202-82e6232e-7157-434c-9aeb-b55287ebf3b7.png)
 * This page shows non-duplicate music logged by the user in a grid/gallery form. On hovering on an item the date of logging is displayed.
-* The page makes use if the _GET function.
+* A GET Request method is used on this page.
 * The page makes use of the Last.FM API.
 * The data is fetched from the 'data' table.
 * The user can sort the data on the basis of various parameters such as Added date(Newest to oldest or oldest to newest) Release date(Newest to oldest or oldest to Newest) and also alphabetically(A-Z or Z-A).
@@ -153,7 +153,7 @@
 ### `media_tv.php` -
 ![Screenshot (86)](https://user-images.githubusercontent.com/108669344/181476234-948cd68c-aef3-4d83-a1f9-7dbcb18856ea.png)
 * This page shows non-duplicate tv shows logged by the user in a grid/gallery form. On hovering on an item the date of logging is displayed.
-* The page makes use if the _GET function.
+* A GET Request method is used on this page.
 * The page makes use of the TMDB(Television and Movie Database) API.
 * The data is fetched from the 'data' table.
 * The user can sort the data on the basis of various parameters such as Added date(Newest to oldest or oldest to newest) Release date(Newest to oldest or oldest to Newest) and also alphabetically(A-Z or Z-A).
@@ -161,7 +161,7 @@
 ### `media_videogame.php` -
 ![Screenshot (87)](https://user-images.githubusercontent.com/108669344/181476305-569232dc-e1db-4f9a-9f93-29df43f4464a.png)
 * This page shows non-duplicate video-games logged by the user in a grid/gallery form. On hovering on an item the date of logging is displayed.
-* The page makes use if the _GET function.
+* A GET Request method is used on this page.
 * The page makes use of the RAWG API.
 * The data is fetched from the 'data' table.
 
@@ -217,7 +217,7 @@
 ### `search_users.php` -
 ![Screenshot (78)](https://user-images.githubusercontent.com/108669344/181476400-855bd89f-46a9-48fb-8fcd-cee7f4c56b4f.png)
 * From this page user can search another users to follow and connect with.
-* The page uses $_POST method to accept the input by the user.
+* The page uses POST request method to send the data from the user input to the server.
 * The results are fetched from the 'users' table and displayed.
 * The page has function to sort the users on various parameters like most number of followers, most active user.
 
@@ -225,7 +225,7 @@
 ![pass-forgor](https://user-images.githubusercontent.com/68660002/181499521-2a75702c-0052-453f-b3c6-e667ba9f3c85.JPG)
 * The page displays single input field which requires user email address  to receive the Password reset  link on.
 * On form submission it checks if the Email entered is registered with WYDRN Service and pushes an email if the Email is registered.
-* Page uses $_POST method to accept the input.
+* The page uses POST request method to send the data from the user input to the server.
 * To verify if the Email is registered with WYDRN service, data is fetched from  'users' table.
 
 ### `delete_user.php` -
@@ -240,7 +240,7 @@
 * Order in which the entries are shown is of most recent to last recent grouped by date. 
 * The data is shown in a tabular manner. 
 * This page also provides a convinience to the user by allowing them to filter the entries on the basis of their desired dates.
-* Page uses $_POST method to accept the desired date from the user. 
+* The page uses POST request method to send the data from the user input to the server.
 * After selecting a date and clicking on the "Filter by date" button user can eaisly access the entries of the selected date.
 * The data displayed is fetched from the table 'data' in the database.
 * Each page has a limit of displaying 10 entries only.
@@ -250,12 +250,13 @@
 ![diary-date](https://user-images.githubusercontent.com/68660002/181499583-cbdbea76-b1ce-4b84-8301-193d8e6bba02.JPG)
 * This page shows the filtered results after the user applies date filter in the diary.
 * Data displayed in fetched from the 'data' table in the database. 
-* A POST Request is made when user clicks the button that forwards them to this page and data is picked based on the date submitted. 
+* The page uses POST request method to send the data from the user input (datepicker) to the server.
 
 ### `edit_profile.php` -
 ![Screenshot (81)](https://user-images.githubusercontent.com/108669344/181476493-f16d9710-da5f-4025-87ef-b0ec80803b47.png)
 * User from this page can change/update profile picture and background banner.
-* The page uses POST method to accept the file which is to be uploaded only in the ".png, .jpg, .jpeg, image/png, image/jpg, image/jpeg, .gif" formats.
+* The page uses POST request method to send the data from the user input to the server.
+* Accepted File formats are ".png, .jpg, .jpeg, image/png, image/jpg, image/jpeg, .gif".
 * Maximum size is 1MB for profile picture and the background banner.
 * User can click on "Update profile " button to update the selected file as a profile photo or background banner.
 * "move_uploaded_file" function is used to move the profile picture into database, also "unlink()" function is used to delete the previous file from the database automatically.
